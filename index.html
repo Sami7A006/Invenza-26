@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invenza 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="page-width nav-inner">
+    <a href="#" class="nav-logo" onclick="goHome(); return false;" aria-label="Invenza 2026 Home">
+      <img src="assets/invenza-logo.png" alt="INVENZA' 26" class="nav-logo-img">
+      <span class="nav-brand-text">Invenza 2026</span>
+    </a>
+    <span class="nav-byline">Organized by <strong><a href="https://www.instagram.com/aiml.club.gcet/" target="_blank" rel="noopener noreferrer" class="nav-instagram-link">AIML-CLUB</a></strong></span>
+  </div>
+</nav>
+
+<main>
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+  <div class="hero-background">
+    <div class="hero-gradient-orb hero-gradient-orb-1"></div>
+    <div class="hero-gradient-orb hero-gradient-orb-2"></div>
+    <div class="hero-gradient-orb hero-gradient-orb-3"></div>
+  </div>
+  <div class="page-width">
+    <div class="hero-glass-card">
+      <h1 class="hero-title">Innovate. Impact. Inspire.</h1>
+      <p class="hero-subtitle">Present impactful ideas for real-world challenges.</p>
+      <div class="hero-logo-curved-wrap">
+        <img src="assets/invenza-logo.png" alt="INVENZA' 26" class="hero-logo-curved">
+      </div>
+      <div class="hero-countdown-wrap">
+        <p id="countdown-label" class="hero-countdown-label">Time left</p>
+        <div class="hero-countdown">
+          <div class="countdown-unit">
+            <span id="countdown-days" class="countdown-value">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-unit">
+            <span id="countdown-hours" class="countdown-value">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-unit">
+            <span id="countdown-minutes" class="countdown-value">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-unit">
+            <span id="countdown-seconds" class="countdown-value">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+      <button type="button" onclick="showDomains()" class="btn hero-cta">Explore Domains</button>
+    </div>
+  </div>
+  </section>
+
+  <!-- About Invenza 2026 -->
+  <section id="about" class="about-section">
+  <div class="page-width">
+    <h2 class="about-heading">About Invenza 2026</h2>
+    <div class="about-heading-accent"></div>
+    <p class="about-description">Invenza 2026 is an ideathon focused on innovation, sustainability, entrepreneurship, and impactful solutions for real-world challenges. Join students from across the country to present transformative ideas that can shape tomorrow.</p>
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="about-card-icon about-card-icon-target">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        </div>
+        <h3 class="about-card-title">Innovation Focused</h3>
+        <p class="about-card-desc">Present groundbreaking ideas that address critical challenges</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon about-card-icon-collab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="about-card-title">Collaborative</h3>
+        <p class="about-card-desc">Work with diverse teams to create impactful solutions</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon about-card-icon-recognition">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        </div>
+        <h3 class="about-card-title">Recognition</h3>
+        <p class="about-card-desc">Showcase your ideas to industry leaders and win prizes</p>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- Event Timeline -->
+  <section id="timeline" class="timeline-section">
+  <div class="page-width">
+    <h2 class="timeline-heading">Ideathon Schedule</h2>
+    <div class="about-heading-accent"></div>
+    <div id="timelineList" class="timeline-list" aria-label="Event schedule"></div>
+  </div>
+  </section>
+
+  <!-- Prize Pool -->
+  <section id="prize" class="prize-section">
+  <div class="page-width">
+    <h2 class="prize-heading">Prize Pool</h2>
+    <div class="about-heading-accent"></div>
+    <p class="prize-intro">Win exciting prizes and recognition for your innovative solutions.</p>
+    <div class="prize-cards">
+      <div class="prize-card prize-card-1">
+        <span class="prize-rank">1st</span>
+        <h3 class="prize-title">First Prize</h3>
+        <p class="prize-desc">₹20,000</p>
+      </div>
+      <div class="prize-card prize-card-2">
+        <span class="prize-rank">2nd</span>
+        <h3 class="prize-title">Second Prize</h3>
+        <p class="prize-desc">₹15,000</p>
+      </div>
+      <div class="prize-card prize-card-3">
+        <span class="prize-rank">3rd</span>
+        <h3 class="prize-title">Third Prize</h3>
+        <p class="prize-desc">₹10,000</p>
+      </div>
+    </div>
+  </div>
+  </section>
+</main>
+
+<!-- DOMAINS SECTION -->
+<section id="domains" class="hidden">
+  <div class="page-width">
+    <h2>Select a Domain</h2>
+    <div id="domainList" class="card-container"></div>
+    <button type="button" onclick="goHome()" class="back-btn">Back</button>
+  </div>
+</section>
+
+<!-- PROBLEMS SECTION -->
+<section id="problems" class="hidden">
+  <!-- List view: 10 problem names per page -->
+  <div id="problemListView" class="page-width problem-list-view">
+    <h2 id="problemDomainTitle"></h2>
+    <p class="page-info" id="pageInfo"></p>
+    <div id="problemNameList" class="problem-name-list"></div>
+    <div class="pagination">
+      <button type="button" id="prevPageBtn" onclick="prevPage()" class="nav-btn">Previous</button>
+      <button type="button" id="nextPageBtn" onclick="nextPage()" class="nav-btn nav-btn-primary">Next</button>
+    </div>
+    <button type="button" onclick="showDomains()" class="back-btn">Back to Domains</button>
+  </div>
+  <!-- Detail view: one problem full details -->
+  <div id="problemDetailView" class="page-width problem-detail-view hidden">
+    <h2 id="problemDetailDomainTitle"></h2>
+    <p class="problem-counter" id="problemCounter"></p>
+    <h3 id="problemTitle" class="problem-title"></h3>
+    <div class="detail-block">
+      <p class="detail-label">Background</p>
+      <p id="problemBackground"></p>
+    </div>
+    <div class="detail-block">
+      <p class="detail-label">Problem Statement</p>
+      <p id="problemStatement"></p>
+    </div>
+    <div class="problem-nav">
+      <button type="button" id="prevBtn" onclick="prevProblem()" class="nav-btn">Previous</button>
+      <button type="button" id="nextBtn" onclick="nextProblem()" class="nav-btn nav-btn-primary">Next</button>
+    </div>
+    <button type="button" onclick="openRegisterModal()" class="btn register-cta">Select & Register</button>
+    <button type="button" onclick="backToList()" class="back-btn">Back to List</button>
+  </div>
+</section>
+
+<!-- Confirmation modal before redirect to registration -->
+<div id="registerModal" class="modal-overlay" aria-hidden="true">
+  <div class="modal-dialog" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+    <h3 id="modalTitle" class="modal-title">Confirm registration</h3>
+    <p class="modal-problem-name" id="modalProblemName"></p>
+    <p class="modal-hint">You will be taken to the registration form for this problem.</p>
+    <div class="modal-actions">
+      <button type="button" onclick="closeRegisterModal()" class="nav-btn">Cancel</button>
+      <button type="button" onclick="confirmRegisterRedirect()" class="btn">Continue</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="page-width footer-inner">
+    <p class="footer-credit">Invenza 2026 — Organized by <strong>AIML-CLUB</strong></p>
+    <a href="https://www.instagram.com/aiml.club.gcet/" target="_blank" rel="noopener noreferrer" class="footer-instagram" aria-label="Follow AIML-CLUB on Instagram">
+      <svg class="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+      </svg>
+      <span>Instagram</span>
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
